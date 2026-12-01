@@ -3,7 +3,7 @@
 | 日本語 | English |
 | --- | --- |
 | [旧高速道路を照らす既視感](roof_park_art_fes_2026_yoshirotten.md) | [Familiar Light on a Former Expressway](roof_park_art_fes_2026_yoshirotten.en.md) |
-| [メディアアートにおける「空の構造」統合モデル](null2_pavilion_discussion_summary.md) | [A Framework for Emptiness in Media Art](null2_pavilion_discussion_summary.en.md) |
+| [鏡の向こうで自分がほどける](null2_pavilion_discussion_summary.md) | [When the Self Comes Undone in the Mirror](null2_pavilion_discussion_summary.en.md) |
 
 前者は『Roof Park Art Fes 2026』におけるYOSHIROTTENの展示を、後者はnull²を手がかりに落合陽一とteamLabの展示を論じる。
 
